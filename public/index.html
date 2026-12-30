@@ -1,14 +1,26 @@
-{
-  "name": "love-telegram-mini-app",
-  "version": "1.0.0",
-  "description": "Telegram Mini App with animated heart",
-  "main": "bot.js",
-  "scripts": {
-    "start": "node bot.js"
-  },
-  "dependencies": {
-    "dotenv": "^16.4.5",
-    "express": "^4.21.2",
-    "telegraf": "^4.16.3"
-  }
-}
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#160817">
+  <title>Люблю тебя ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main class="scene">
+    <div class="glow"></div>
+    <div class="sparkles" aria-hidden="true"></div>
+    <div class="heart-wrap" aria-label="Анимированное сердечко">
+      <div class="heart">♥</div>
+    </div>
+    <h1>Люблю тебя</h1>
+    <p class="subtitle">На всех языках мира ❤️</p>
+    <div class="words" id="words" aria-live="polite"></div>
+    <button id="again" type="button">Ещё раз ❤️</button>
+    <footer>Ты особенный человек ✨</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
